@@ -24,3 +24,12 @@ value (int) — искомый элемент.
 ```sh
 int index = ArrayHelper.FindElement(new int[] { 10, 20, 30 }, 20);
 ```
+### **4. Примеры использования методов (Examples)**
+```markdown
+# Примеры использования ArrayLibrary
+
+## 1. Сортировка массива
+```csharp
+int[] numbers = { 9, 3, 6, 2 };
+int[] sorted = ArrayHelper.SortArray(numbers);
+Console.WriteLine(string.Join(", ", sorted)); // 2, 3, 6, 9
