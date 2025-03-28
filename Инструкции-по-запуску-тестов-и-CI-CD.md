@@ -8,7 +8,7 @@ dotnet test
 ## 2. Автоматическое тестирование в GitHub Actions
 При `push` или `pull request` запускаются автоматические тесты.
 ### GitHub Actions Workflow:
-      ```yaml
+
       name: .NET Build & Test
 
       on: [push, pull_request]
