@@ -9,3 +9,4 @@ dotnet add package ArrayLibrary
 <ItemGroup>
     <PackageReference Include="ArrayLibrary" Version="1.0.0" />
 </ItemGroup>
+```
